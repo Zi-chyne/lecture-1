@@ -1,0 +1,8 @@
+node_modules
+*.blend
+*.zip
+*.exr
+*.mtlx
+*.usdc
+
+
